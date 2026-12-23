@@ -19,7 +19,7 @@ flowchart LR
     B --> C[("Redshift<br/>raw to curated")]
     C --> D["Dashboards<br/>QuickSight / Power BI"]
     C --> E["AI<br/>text-to-SQL / LLM apps"]
-    F["Airflow / dbt"] -.->|"orchestration and tests"| B
+    F["Airflow / dbt<br/>orchestration and tests"] -.-> B
     F -.-> C
 ```
 
