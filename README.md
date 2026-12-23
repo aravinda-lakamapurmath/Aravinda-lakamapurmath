@@ -1,34 +1,62 @@
-# Hi, I'm Aravinda Lakamapurmath 👋
+# Aravinda Lakamapurmath
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
-<br><br>
+**Senior Data Engineer** · Bengaluru, India
 
-**Transitioning from Electrical Engineering to Data Engineering** with a strong passion for **Data Science** and cloud technologies. My journey into tech is driven by curiosity and a desire to build data solutions that create real-world impact.
+I connect EHR and workforce systems to AWS data platforms, and build the data layer AI runs on.
 
-### 🌟 What I’m currently working on:
-- Building a Django-based web app that processes and visualizes CSV files
-- Working on Azure Data Engineering projects with ADLS and Data Factory
-- Building data pipelines using Apache Airflow and DBT
-- Healthcare Data Insights: AWS-Powered Analytics Pipeline with Power BI
-- Sales Data Intelligence: End-to-End Analytics Pipeline with Azure
-- Tranformation of data using S3 and AWS glue
+Most of my work is getting clinical and operational data out of systems that were never designed
+to share it — PointClickCare, Athenahealth, UKG, Sage — and landing it somewhere a dashboard or a
+model can actually use. Before data I programmed PLC and SCADA systems in a steel plant, which is
+where I learned that a pipeline nobody can observe is a pipeline nobody trusts.
 
+---
 
-### 🛠️ Technologies and Tools:
-- **Languages**: Python, SQL (Redshift, Azure SQL)
-- **Frameworks**: Django, Pandas, NumPy
-- **Cloud Platforms**: Azure (Data Factory, Data Lake Storage), AWS (Glue,S3,RDS)
-- **Tools**: Apache Airflow, DBT, Git
+## What I build
 
-### 🚀 Current Goals:
-- Continue developing skills in cloud-based data engineering
-- Work on real-world data projects to enhance my portfolio
+```mermaid
+flowchart LR
+    A["EHR and HR systems<br/>FHIR / REST / SFTP"] --> B["Ingestion<br/>Glue / Lambda / Python"]
+    B --> C[("Redshift<br/>raw to curated")]
+    C --> D["Dashboards<br/>QuickSight / Power BI"]
+    C --> E["AI<br/>text-to-SQL / LLM apps"]
+    F["Airflow / dbt"] -.->|"orchestration and tests"| B
+    F -.-> C
+```
 
-### 📫 Let's connect:
-- <img src="https://user-images.githubusercontent.com/74038190/235294012-0a55e343-37ad-4b0f-924f-c8431d9d2483.gif" width="100"> [LinkedIn](https://www.linkedin.com/in/aravinda-l-m/)
-- <img src="https://user-images.githubusercontent.com/74038190/216122065-2f028bae-25d6-4a3c-bc9f-175394ed5011.png" alt="E-Mail" width="120" /> [Email me](mailto:aravind.lakamapurmath@gmail.com)
+## Systems I have integrated
 
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9d0fd0c4-5c7f-4122-b884-64a1e1685d2d" width="500">
-<br><br>
+| System | How |
+| --- | --- |
+| PointClickCare | SFTP feeds, REST API, FHIR Bulk Data, Marketplace app |
+| Athenahealth, ExaCare | REST API ingestion |
+| Inspiren, ALIS | Sensor and clinical event feeds |
+| UKG / UltiPro, ADP | Workforce and payroll extracts |
+| Sage, NetSuite | Finance and ERP extracts |
 
+The hard part is rarely the transform. It is auth that rotates, files that arrive late or twice,
+and schemas that change without telling anyone.
 
+## Stack
+
+**Languages** Python · SQL · PySpark
+
+**AWS** Glue · Redshift · S3 · Lambda · Step Functions · DMS · RDS · IAM · CloudWatch
+
+**Orchestration** Airflow · dbt · Step Functions
+
+**Integration** FHIR Bulk Data · REST APIs · SFTP · CDC · mTLS and JWT auth
+
+**AI** LLM APIs · prompt engineering · FastAPI · Claude Code · Cursor
+
+**BI** QuickSight · Power BI · Qlik
+
+## Currently
+
+- A natural-language-to-SQL engine that introspects a database schema and answers questions in
+  plain English — FastAPI, React, LLM APIs
+- FHIR Bulk Data ingestion: `$export`, NDJSON, mTLS and JWT auth
+- Cost and performance tuning across Redshift and Glue
+
+## Elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/aravinda-l-m) · aravind.lakamapurmath@gmail.com
